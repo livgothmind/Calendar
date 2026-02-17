@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build outputs
+dist/
+build/
+*.exe
+
+# Cache
+.cache/
+*.cache
+Cache.js*
+Cache.d.ts*
+Downloader.js*
+Downloader.d.ts*
+GetDownloader.js*
+GetDownloader.d.ts*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Electron
+electron/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
+~*
