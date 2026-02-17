@@ -7,6 +7,9 @@ dist/
 build/
 *.exe
 
+# Large video files
+assets/videos/*.mp4
+
 # Cache
 .cache/
 *.cache
