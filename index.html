@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Night Focus - Productivity Hub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Decorative star background -->
+        <img src="assets/images/star-removebg-preview.png" alt="Star decoration" class="star-deco star-1">
+        <img src="assets/images/star-removebg-preview.png" alt="Star decoration" class="star-deco star-2">
+        <img src="assets/images/star-removebg-preview.png" alt="Star decoration" class="star-deco star-3">
+        <img src="assets/images/star-removebg-preview.png" alt="Star decoration" class="star-deco star-4">
+        <img src="assets/images/star-removebg-preview.png" alt="Star decoration" class="star-deco star-5">
+        <img src="assets/images/star-removebg-preview.png" alt="Star decoration" class="star-deco star-6">
+        <img src="assets/images/star-removebg-preview.png" alt="Star decoration" class="star-deco star-7">
+        <img src="assets/images/star-removebg-preview.png" alt="Star decoration" class="star-deco star-8">
+        
+        <!-- Header -->
+        <header class="app-header">
+            <h1 class="app-title">⋆˚☆ Night Focus ⋆ Productivity Hub ✮°˖</h1>
+        </header>
+
+        <!-- Hero Section with Image -->
+        <section class="hero-section">
+            <div class="image-gallery">
+                <img src="https://i.pinimg.com/1200x/35/4e/55/354e55d1fcba1adc4a0b6717983dc59e.jpg" alt="Aesthetic 1" class="gallery-img">
+                <img src="https://i.pinimg.com/736x/76/35/00/763500f2ea9f0070017abe0feb49dccd.jpg" alt="Aesthetic 2" class="gallery-img">
+                <img src="https://i.pinimg.com/736x/6f/d5/31/6fd531ddc42c2ce4c80e8733339ba2fb.jpg" alt="Aesthetic 3" class="gallery-img">
+                <img src="https://i.pinimg.com/736x/45/f3/d2/45f3d21a633c41f71f6dcae1d038da3a.jpg" alt="Aesthetic 4" class="gallery-img">
+            </div>
+        </section>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Left Column: Calendar & Tasks -->
+            <div class="left-column">
+                <!-- Calendar Section -->
+                <section class="card calendar-section">
+                    <h2 class="section-title">⋆˚ Calendar ˚⋆</h2>
+                    <div class="calendar-display">
+                        <div class="current-date" id="currentDate"></div>
+                        <div class="current-time" id="currentTime"></div>
+                    </div>
+                    <div class="calendar-grid" id="calendarGrid"></div>
+                </section>
+
+                <!-- Task Manager Section -->
+                <section class="card task-section">
+                    <h2 class="section-title">✮ Task Manager ⋆.˚</h2>
+                    <div class="task-input-container">
+                        <input type="text" id="taskInput" class="task-input" placeholder="Add a new task...">
+                        <button id="addTaskBtn" class="btn btn-add">Add</button>
+                    </div>
+                    <ul class="task-list" id="taskList"></ul>
+                </section>
+            </div>
+
+            <!-- Right Column: Timer & Music -->
+            <div class="right-column">
+                <!-- Focus Timer Section -->
+                <section class="card timer-section">
+                    <h2 class="section-title">☆˖° Focus Timer °˖☆</h2>
+                    
+                    <!-- Timer Controls -->
+                    <div class="timer-controls">
+                        <div class="timer-input-group">
+                            <label for="minutesInput">Minutes:</label>
+                            <input type="number" id="minutesInput" class="timer-input" value="25" min="1" max="120">
+                        </div>
+                        <div class="timer-buttons">
+                            <button id="startBtn" class="btn btn-start">Start</button>
+                            <button id="pauseBtn" class="btn btn-pause">Pause</button>
+                            <button id="resetBtn" class="btn btn-reset">Reset</button>
+                        </div>
+                    </div>
+
+                    <!-- Timer Display -->
+                    <div class="timer-display" id="timerDisplay">25:00</div>
+                </section>
+
+                <!-- Music Player Section -->
+                <section class="card youtube-section">
+                    <h2 class="section-title">⊹⋆ Focus Music ⋆⊹</h2>
+                    <div class="youtube-container">
+                        <video 
+                            id="musicPlayer"
+                            width="100%" 
+                            height="400" 
+                            controls 
+                            loop
+                            preload="auto"
+                            controlsList="nodownload"
+                            style="border-radius: 12px; background: #1b2838; cursor: pointer;">
+                            <source src="assets/videos/NoWayBackNow.mp4" type="video/mp4">
+                            <div style="color: #7a9bb5; padding: 20px; text-align: center;">
+                                ⚠️ Video non trovato! <br>
+                                Salva il video come <strong>NoWayBackNow.mp4</strong> nella cartella <strong>assets/videos/</strong>
+                            </div>
+                        </video>
+                        <p style="margin-top: 10px; text-align: center; color: #7a9bb5; font-size: 0.9rem;">
+                            🎵 ENHYPEN - Focus Playlist<br>
+                            <span style="font-size: 0.75rem; color: #5e8fb3;">Clicca per riprodurre</span>
+                        </p>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/renderer.js"></script>
+</body>
+</html>
